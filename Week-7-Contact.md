@@ -1,5 +1,5 @@
 Identify the core of the concept (MVP) <br />
-What si the absolute minimum you need to show?<br />
+What is the absolute minimum you need to show?<br />
 What does that entail for prototype?
 <br />
 Prototype at each standup
@@ -26,3 +26,13 @@ This would include being able to:
 Stand up 12th September
 Stand up 3rd October
 Stand up 17th October
+
+## Outcomes of the contact:
+Have the paper prototypes done by Fri - each group member is going to do one variation of a prototype. <br />
+Have user testing done by this time as well ?<br />
+Have a survey done by Friday - to test the prototype. <br />
+ - Google survey that all group members are going to use for user testing. This will allow gathering of consistent and comparable data
+
+<br /><br />
+
+Note: the prototype may not be tested using teachers. 
