@@ -14,7 +14,7 @@ To provide a platform for teachers to create and share lesson plans which adhere
 
 This would include being able to: 
 
-* Upload/download files
+* Upload/download files (the simulation of doing so)
 * Commenting on uploaded files
 * Home page
 * About page
@@ -22,6 +22,8 @@ This would include being able to:
 * Lesson plans page
 * Search function (to sift through)
 * Sort function (Alphabetical, Subject, Year level, Rating, etc.) 
+
+What are the interactions with the system that we want the user to have? And interactions with each other (social nature)? 
 
 Stand up 12th September
 Stand up 3rd October
