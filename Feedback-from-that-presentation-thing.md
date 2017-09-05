@@ -5,7 +5,7 @@ Need work on the context, and the plan
 Feedback 2:
 <br />
 Why don't teachers share lesson plans now?
-In a professiional role, never put anything in writing that could identify a child with problems.
+In a professional role, never put anything in writing that could identify a child with problems.
 <br />
 Feedback 3:
 <br />
