@@ -1,4 +1,4 @@
 Post results and analysis of user testing here...
 # Paper Prototyping
 
-[[Images/HomePage.jpg]]
+[[images/HomePage.jpg]][[images/AboutPage.jpg]][[images/PlanPage.jpg]]
