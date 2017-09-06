@@ -23,7 +23,8 @@ This would include being able to:
 * Search function (to sift through)
 * Sort function (Alphabetical, Subject, Year level, Rating, etc.) 
 
-What are the interactions with the system that we want the user to have? And interactions with each other (social nature)? 
+_Disucssion with Lorna:_
+When working towards our solution, we should be considering: What are the interactions with the system that we want the user to have? And interactions with each other (social nature)? What do we need to create in order for the users to be able to experience our idea (get an accurate idea of what we're pitching)? 
 
 Stand up 12th September
 Stand up 3rd October
