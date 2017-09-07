@@ -23,3 +23,10 @@ This prototype demonstrates three pages that would satisfy the project MVP:
 * Have the main page change daily based on what teachers are doing (planning to teach on that day contextually e.g. your own teaching plan). Have the main page as the daily plan, and changed based on what a teacher is going to be teaching. 
 
 <hr />
+
+Testing Session 2
+
+* The magnifying glass should be on the other side (it is currently on the left, it should be on the right).
+* The plus button is a make a new lesson - this is pretty clear.
+* The up arrow looks like an upgrade to premium feature.
+* This is because the add arrow looks like it should be upload
