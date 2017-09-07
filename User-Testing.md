@@ -8,7 +8,7 @@ This prototype demonstrates three pages that would satisfy the project MVP:
 * An About page that will contain information about the purpose of the application, target audience, problem the application is targeted at, and the solution being proposed.
 [[images/HomePage.jpg]][[images/AboutPage.jpg]][[images/PlanPage.jpg]]
 
-### Testing Session 1
+### Testing Session 1 (07/09)
 * Visual communication is a bit off on one of the pages
 * The plus and the upload are a bit confusing because it looks like the + and upload do the same thing
 * Add a grade column to the main page so you can sort by year level
