@@ -21,3 +21,5 @@ This prototype demonstrates three pages that would satisfy the project MVP:
 * This could also be a tool for teachers to organise their lesson plans
 * If you have teachers who job share they can use this as a communicational tool for keeping each other up to date on what they have taught
 * Have the main page change daily based on what teachers are doing (planning to teach on that day contextually e.g. your own teaching plan). Have the main page as the daily plan, and changed based on what a teacher is going to be teaching. 
+
+<hr />
