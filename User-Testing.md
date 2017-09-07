@@ -24,7 +24,7 @@ This prototype demonstrates three pages that would satisfy the project MVP:
 
 <hr />
 
-Testing Session 2
+### Testing Session 2
 
 * The magnifying glass should be on the other side (it is currently on the left, it should be on the right).
 * The plus button is a make a new lesson - this is pretty clear.
