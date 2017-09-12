@@ -85,3 +85,22 @@ There was no function saying you could add threads, lesson plans or other types 
 Ability to create meet ups, for teachers to ask more personal advice.
 7. Are there any issues with this application you can see that haven't been considered?
 There was indication of how to sort, I had no idea it could be sorted by pressing the headers.
+
+## Paper Prototype 2
+[Paper Prototype 2](https://xd.adobe.com/view/59314b88-9c51-4c44-8a1e-8ce6544f2b39/screen/d6450b4e-d470-4e9d-8609-a59193994dc3/Home?fullscreen)
+
+### Testing Session 3 (11/09)
+1. Would you use this product as a teacher?
+Yes
+2. Why/why not?
+It just depends on my situation. I would use it occasionally, but I create lesson plans based on how my specific class likes to learn.
+3. How would you rate your initial impression of this product?
+3/5
+4. Why did you feel that way about your experience?
+It's really basic at the moment. But it has more potential.
+5. Was there anything in the application that you thought should be there? If so, what?
+organisation page
+6. What additional functionality would you like to see in an application of this nature?
+Maybe an organisation page where teachers can be sorted in to which area of schools they teach in? or their specific school.
+7. Are there any issues with this application you can see that haven't been considered?
+General lesson plans lack depth. and usually need to be made to cater to the class.
