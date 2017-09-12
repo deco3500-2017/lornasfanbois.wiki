@@ -40,6 +40,12 @@ This prototype demonstrates four pages that would satisfy the project MVP:
 * An article page showing how the layout would look like. It has the article on one side and comments on the other so that the comments can directly refer to parts, with a pointer, of the article allowing for an easier way to ask questions directly about it.
 * A profile page showing the teacher's handle, when they joined, subjects they teach, how long they have been teaching, posts they have made and posts they have commented on.
 
+![paperprototype profile](https://user-images.githubusercontent.com/30488318/30305418-2a07bfaa-97b6-11e7-8318-ed6ddeee48af.jpg)
+![paperprototype lessonplan](https://user-images.githubusercontent.com/30488318/30305420-2b97ada8-97b6-11e7-9085-29f155d17751.jpg)
+![paperprototype search](https://user-images.githubusercontent.com/30488318/30305421-2cfbd87c-97b6-11e7-9fd4-60d46bd359e4.jpg)
+![paperprototype homepage](https://user-images.githubusercontent.com/30488318/30305423-2fa94ef6-97b6-11e7-8e3f-11ad29ec275a.jpg)
+
+
 Survey
 1. Would you use this product as a teacher?
 
