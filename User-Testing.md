@@ -30,3 +30,58 @@ This prototype demonstrates three pages that would satisfy the project MVP:
 * The plus button is a make a new lesson - this is pretty clear.
 * The up arrow looks like an upgrade to premium feature.
 * This is because the add arrow looks like it should be upload
+
+## Paper Prototype 2
+This prototype demonstrates four pages that would satisfy the project MVP: 
+* A Home page that contains most viewed and top rated pages of discussion with details of the title, subject, author and comments. 
+* The search page with a list of results and information pretaining to that article such as title, author, subject, user, comments, views and rating.
+* An article page showing how the layout would look like. It has the article on one side and comments on the other so that the comments can directly refer to parts, with a pointer, of the article allowing for an easier way to ask questions directly about it.
+* A profile page showing the teacher's handle, when they joined, subjects they teach, how long they have been teaching, posts they have made and posts they have commented on.
+
+Survey
+1. Would you use this product as a teacher?
+
+2. Why/why not?
+
+3. How would you rate your initial impression of this product?
+
+4. Why did you feel that way about your experience?
+
+5. Was there anything in the application that you thought should be there? If so, what?
+
+6. What additional functionality would you like to see in an application of this nature?
+
+7. Are there any issues with this application you can see that haven't been considered?
+
+### Testing Session 1 (11/09)
+1. Would you use this product as a teacher?
+Yes
+2. Why/why not?
+Because it would be helpful to look at other teachers' lesson plans to get ideas for my own class.
+3. How would you rate your initial impression of this product?
+3/5
+4. Why did you feel that way about your experience?
+Some parts of the website could have been made more clear.
+5. Was there anything in the application that you thought should be there? If so, what?
+Separate sections for review of different things like lesson plans, lesson activities, applications. Sort by bar. Make the account of the person that posted more evident - to the side with a profile picture to make it easier to know what to click on. Related / similar posts under the articles.
+6. What additional functionality would you like to see in an application of this nature?
+Private chat functionality.
+7. Are there any issues with this application you can see that haven't been considered?
+No.
+<hr />
+
+### Testing Session 2 (11/09)
+1. Would you use this product as a teacher?
+Yes
+2. Why/why not?
+I think it would be very good for teachers to share there knowledge and lesson plans. This would help all teachers out, as if its already done why re-do it
+3. How would you rate your initial impression of this product?
+3/5
+4. Why did you feel that way about your experience?
+Hard to tell as it was just basic ui stuff. However some of it was pretty intuitive and some not so much.
+5. Was there anything in the application that you thought should be there? If so, what?
+There was no function saying you could add threads, lesson plans or other types of discussion pages. I am guessing it just was not implemented for the paper prototype but being able to differentiate between different types of discussion threads other than grade/year and subject. As some discussions could be about topics that cover multiple disciplines.
+6. What additional functionality would you like to see in an application of this nature?
+Ability to create meet ups, for teachers to ask more personal advice.
+7. Are there any issues with this application you can see that haven't been considered?
+There was indication of how to sort, I had no idea it could be sorted by pressing the headers.
