@@ -93,7 +93,7 @@ Ability to create meet ups, for teachers to ask more personal advice.
 7. Are there any issues with this application you can see that haven't been considered?
 There was indication of how to sort, I had no idea it could be sorted by pressing the headers.
 
-## Paper Prototype 3 (Adobe XD design)
+## Paper Prototype 3 (Adobe XD)
 (Ihsaan)
 [Paper Prototype 3](https://xd.adobe.com/view/59314b88-9c51-4c44-8a1e-8ce6544f2b39/screen/d6450b4e-d470-4e9d-8609-a59193994dc3/Home?fullscreen)
 
