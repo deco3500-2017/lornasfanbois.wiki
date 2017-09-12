@@ -1,7 +1,8 @@
 Post results and analysis of user testing here...
 # Paper Prototyping
 
-## Paper Prototype 1
+## Paper Prototype 1 
+(Digby)
 This prototype demonstrates three pages that would satisfy the project MVP: 
 * A Home page that contains a list of available lesson plans along with information pertaining to those plans, such as the number of downloads, ratings, when it was posted and by whom. 
 * A Lesson Plan page that shows a demo of a selected lesson plan. Data about the plan such as when it was posted, ratings, number of comments, downloads, and the subject the plan relates to. On this page, comments/reviews relating to the plan can also be viewed, read, and posted. (repost this page with updated "rate" button).
@@ -32,9 +33,10 @@ This prototype demonstrates three pages that would satisfy the project MVP:
 * This is because the add arrow looks like it should be upload
 
 ## Paper Prototype 2
+(Judah)
 This prototype demonstrates four pages that would satisfy the project MVP: 
 * A Home page that contains most viewed and top rated pages of discussion with details of the title, subject, author and comments. 
-* The search page with a list of results and information pretaining to that article such as title, author, subject, user, comments, views and rating.
+* The search page with a list of results and information pertaining to that article such as title, author, subject, user, comments, views and rating.
 * An article page showing how the layout would look like. It has the article on one side and comments on the other so that the comments can directly refer to parts, with a pointer, of the article allowing for an easier way to ask questions directly about it.
 * A profile page showing the teacher's handle, when they joined, subjects they teach, how long they have been teaching, posts they have made and posts they have commented on.
 
@@ -87,7 +89,28 @@ Ability to create meet ups, for teachers to ask more personal advice.
 There was indication of how to sort, I had no idea it could be sorted by pressing the headers.
 
 ## Paper Prototype 3 (Adobe XD design)
+(Ihsaan)
 [Paper Prototype 3](https://xd.adobe.com/view/59314b88-9c51-4c44-8a1e-8ce6544f2b39/screen/d6450b4e-d470-4e9d-8609-a59193994dc3/Home?fullscreen)
+
+This prototype demonstrates four pages that would satisfy the project MVP: 
+* A Home page that contains place holder text. 
+* The search page with a list of results that grouped by subject and year and contains rating.
+* An about page with place holder text
+
+Survey
+1. Would you use this product as a teacher?
+
+2. Why/why not?
+
+3. How would you rate your initial impression of this product?
+
+4. Why did you feel that way about your experience?
+
+5. Was there anything in the application that you thought should be there? If so, what?
+
+6. What additional functionality would you like to see in an application of this nature?
+
+7. Are there any issues with this application you can see that haven't been considered?
 
 ### Testing Session 1 (11/09)
 1. Would you use this product as a teacher?
