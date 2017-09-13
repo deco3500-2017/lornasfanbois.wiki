@@ -1,9 +1,9 @@
 # Accessing the Group Zone
-
-If you're on campus:
+Use these as your host in FileZilla if...
+you're on campus:
 s1234567-lornasfanbois.zones.eait.uq.edu.au
 
-If you're off campus:
+you're off campus:
 s1234567-lornasfanbois.uqcloud.net
 
 Replace S1234567 with your s0000000 number and the password is the password you use to login to PCs.
