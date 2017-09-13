@@ -13,4 +13,4 @@ Use these as your host in FileZilla if...<br />
 Replace S1234567 with your s0000000 number and the password is the password you use to login to PCs. The port number is 22.
 
 We have php and MySQL enabled. If you want to access phpmyadmin 
-[lornasfanbois.uqcloud.net/phpmyadmin](lornasfanbois.uqcloud.net/phpmyadmin)
+[https://lornasfanbois.uqcloud.net/phpmyadmin/index.php?server=1](https://lornasfanbois.uqcloud.net/phpmyadmin/index.php?server=1)
