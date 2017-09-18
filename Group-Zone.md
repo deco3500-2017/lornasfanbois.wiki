@@ -25,3 +25,6 @@ The issue with phpmyadmin:
 
 log into **MOSS** and run the command:
 `triton instance reboot lornasfanbois`
+
+Getting the password for mysql root:
+https://help.eait.uq.edu.au/smartos/webproject/enabling-services.html
