@@ -19,4 +19,9 @@ We have php and MySQL enabled. If you want to access phpmyadmin
 
 ## Tech Help
 
-https://help.eait.uq.edu.au/smartos/webproject/
+https://help.eait.uq.edu.au/smartos/webproject/problems.html
+
+The issue with phpmyadmin:
+
+log into **MOSS** and run the command:
+`triton instance reboot lornasfanbois`
