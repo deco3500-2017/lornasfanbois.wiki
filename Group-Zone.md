@@ -14,3 +14,9 @@ Replace S1234567 with your s0000000 number and the password is the password you 
 
 We have php and MySQL enabled. If you want to access phpmyadmin 
 [https://lornasfanbois.uqcloud.net/phpmyadmin/index.php?server=1](https://lornasfanbois.uqcloud.net/phpmyadmin/index.php?server=1)
+
+<hr />
+
+## Tech Help
+
+https://help.eait.uq.edu.au/smartos/webproject/
