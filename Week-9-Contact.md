@@ -27,3 +27,9 @@ We are going to attempt to have the MVP finished for the Week 10 Stand up. This 
 1. Included functionality
 2. Performance of functionality
 3. Feedback on aesthetic of the site
+
+
+## Feedback
+Include some stuff that is going to demonstrate the value to teachers. Don't make the user do too much work. If you can give concrete data that they can see the value of the product. This also allows users to give concrete feedback about the product. 
+
+Give users a way to form a connection - allow them to build a profile, or make some kind of connection without having that face to face connection. Give users the option to make their post anonymous or not. This way users can post good content and associate them self with out, but users can also flame a child without being blamed
