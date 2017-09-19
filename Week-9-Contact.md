@@ -9,9 +9,6 @@
 * Basic queries and functions have been created that are going to handle transfer of data to and from the database
  
 
-
-
-
 Going to need to add an association between uploaded resources and posts. 
 
 ## Moving forward
@@ -20,6 +17,7 @@ To have complete by week 10 (next stand up):
 We are going to attempt to have the MVP finished for the Week 10 Stand up. This will include:
 
 
+* Continue developing functional requirements 
 * Refined database - changes will be made as functional requirements change
 * Users able to post - at least threads. Files if time permits (this may be simulated)
 * Users able to rate and comment posts
