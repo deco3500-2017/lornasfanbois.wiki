@@ -4,7 +4,7 @@ The live zone is [here](https://lornasfanbois.uqcloud.net/).
 
 Use these as your host in FileZilla if...<br />
 * you're **on** campus:
-**s1234567-lornasfanbois.zones.eait.uq.edu.au**
+**lornasfanbois.zones.eait.uq.edu.au**
 
 
 * you're **off** campus:
