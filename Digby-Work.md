@@ -21,6 +21,10 @@ I began work on the electronic prototype early in an attempt to allow time for t
 ## Database
 I created the database early in the project to facilitate generation of prototypes. This was initially a collection of tables created with the intention of eventually being able to support functionality that would be required of the system. Integrity constraints were not introduced into the database early on to enable testing of code without having to account for the additional inconvenience constraints introduced. As functionality in the php was refined, integrity constraints were introduced in line with good practice. The database has been in a continual state of development since its creation, and is being adapted and developed as functionality in the system evolves.
 
+Integrity constraints were introduced to the database following the development and testing of code that interacted with the table. The schema including constraints (represented by the coloured lines) can be viewed below (this is subject to change as the requirements of the prototype develop).
+
+![database schema](https://user-images.githubusercontent.com/30386028/31572222-2186f714-b0e4-11e7-9e95-0f2b6708a531.PNG)
+
 ## PhP + Backend functionality
 I began development of the backend during the research phase. Several key pieces of functionality were identified early on in the process, and generic code was written that could fulfil these requirements. Code was designed with a forward-thinking flexible approach, and thoroughly document to facilitate use by group members. I began by creating component includes of parts of the system, and generic structural code such as the head and closing tags. I then moved on to creating php database functionality. 
 
