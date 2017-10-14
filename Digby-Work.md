@@ -1,3 +1,5 @@
+With all work I have undertaken throughout the project I have provided thorough documentation to facilitate use by group members. 
+
 ## [Research](https://github.com/deco3500-2017/lornasfanbois/wiki/Research)
 I conducted research using a combination on academic sources and news paper articles. I synthesised the data from these sources into documentation that assisted to identify factors that contribute to the issue we are addressing within our domain.
  
