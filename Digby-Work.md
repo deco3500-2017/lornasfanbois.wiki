@@ -1,4 +1,4 @@
-## [Research](https://github.com/deco3500-2017/lornasfanbois/wiki/Research) Phase
+## [Research](https://github.com/deco3500-2017/lornasfanbois/wiki/Research)
 I conducted research using a combination on academic sources and news paper articles. I synthesised the data from these sources into documentation that assisted to identify factors that contribute to the issue we are addressing within our domain.
  
 I performed interviews and discussions with teachers early in the project as part of research to gather data from people who are the target audience of the final prototype. 
