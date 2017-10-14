@@ -30,3 +30,10 @@ I began development of the backend during the research phase. Several key pieces
 
 These documents were created with a similar approach to the other php documents that users would actually see. So they have been split into different functionality that can be included and called as necessary, and contain generic functions that perform functionality that comprises functionality that is going to be required in order to meet our MVP. 
 
+### Writing and storing posts
+Posting was the first part of the system I created. This was the basis of our concept, and was prioritised accordingly.
+
+### Tagging posts
+Post tagging was prototyped as a way for users to be able to group their posts.
+
+### Viewing Posts
