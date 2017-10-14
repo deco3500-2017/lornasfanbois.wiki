@@ -10,22 +10,20 @@ Teacher attrition is defined by (person) as "quote". Buchanan et al. identify fi
 
 ## Collegiality and support
 A strong support network allows new teachers to learn to manage their workload, and feel confident in their job. Teachers learn to cope with and solve issues from more experienced teachers, and gain
-Helps teachers learn to cope with the demands of the job, and how to do the job efficiently and effectively. New teachers report that having professional, supportive colleagues made their job 
+Helps teachers learn to cope with the demands of the job, and how to do the job efficiently and effectively. New teachers report that having professional, supportive colleagues made their job more manageable and helped alleviate some of the difficulties presented early in a teacher's career (learning the job while also managing a significant workload). 
 
 ## Student engagement and behaviour management
 New teachers report that their university education did not prepare them for managing behaviour problems and an unruly classroom. This issue is compounded by schools’ reluctance or inability to expel students. A teacher spoken with confirmed this is a factor that negatively impacts parts of her job. The school she teaches at often receives students who have previously been “asked to leave” other schools in the district, or have moved to the area to be closer to an incarcerated relative. The school receives funding for these students, and as a result of this funding the school will only expel students in extreme circumstances. This leads to teachers feeling unsafe in the classroom. 
 
-Teachers must learn to deal with parents, which is something that comes with experience. A teacher spoken with said that she is often horrified when she sees the way less experience teachers interact with parents. 
-This issue also relates back to Collegiality and support. Teachers find it difficult to manage behaviour problems when there are colleagues who are inconsistent or lax with discipline. 
-She also commented that in her thirty years of teaching she has noticed that behaviour issues are becoming worse, and parental support diminishing. 
-
-
+Collegiality and support is a significant contributing factor to this point. There is often inadequate support from the school (principal) when dealing with behaviour problems. An anecdote from Buchanan et al's article discusses something that would seem sensational to the general public, but is quite common according to teachers interviewed. The story is about a teacher being punched by a student and and sending that student to the principal. The student returned to the class shortly thereafter, and there were no repercussion for this student's actions. 
 
 
 ## Professional Learning
 Teachers value learning from sources outside their immediate school environment, and in many cases (particularly in small schools) will not have access to resources within their immediate school environment. 
 
-This issue was also specifically mentioned in interviews with teachers. Teachers who are currently in the field commented that the professional development they are required to attend is often undertaken because it is mandated by the job (teachers are required to undertake a certain number of hours of professional development) rather than because it is meaningful or even relevant to their jobs. A teacher spoken to gave an example of being required to attend a mindfulness workshop that suggested a light-handed, diplomatic approach to major behaviour problems. The presenter of the session had spent less than a year as a full-time teacher before transitioning into a training role. 
+This issue was also specifically mentioned in interviews with teachers. Teachers who are currently in the field commented that the professional development they are required to attend is often undertaken because it is mandated by the job (teachers are required to undertake a certain number of hours of professional development annually) rather than because it is meaningful or even relevant to their jobs. A teacher spoken to gave an example of being required to attend a mindfulness workshop that suggested a light-handed, diplomatic approach to major behaviour problems. The presenter of the session had spent less than a year as a full-time teacher before transitioning into a training role. 
+
+This point is also particularly important for teachers who are required to teach outside their field. Stroud (2017), while presenting some extreme figures about teacher attrition and suggesting we're heading for a crisis, raises the point that teachers leaving are taking their skills with them and other teachers are required to fill the gaps. This leads to teachers who are not experienced teaching in a field they are not familar with. This point leans on the whole having people there who can help adapt to teaching in new and unfamiliar fields.
 
 ## Workload
 The amount of work that teachers have to do in their first year of teaching as well as trying to find their footing in the work place puts significant strain on new teachers. This issue is compounded by other factors discussed
