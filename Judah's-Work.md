@@ -21,3 +21,5 @@ Other notes found in this article
 
 From these notes it can be seen that the platform being created should be one that encourages mentorship, reflection on one's own work and the work of others, and support for their fellow teachers. This platform will allow mentors and mentees to have more time to communicate as they will be able to continue their discussions wherever at their own leisure. The platform will allow teachers to share lesson plans which will help pass on experience and have comment sections to allow feedback on those lesson plans. If we allow private messaging this could allow teachers to give each other emotional support.    
 
+Julie S. Long, S. M.-R. (2012). Literature Review on Induction and Mentoring Related to Early Career Teacher Attrition and Retention. Mentoring & Tutoring: Partnership in Learning, 7-26.
+
