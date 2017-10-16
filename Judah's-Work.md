@@ -1,4 +1,4 @@
-# Background Research
+## Background Research
 From research gathered it can be seen that teacher attrition is an economic, social and educational concern (Julie S. Long, 2012). Induction programs which heavily involves mentoring can be seen to help alleviate this issue. These programs help alleviate early career teacher attrition, increase teacher retention rates and improve teaching quality(Julie S. Long, 2012).  
 
 In order for an induction program to be of quality it needs to pass certain criteria (Julie S. Long, 2012).
@@ -24,3 +24,20 @@ From these notes it can be seen that the platform being created should be one th
 Reference:
 Julie S. Long, S. M.-R. (2012). Literature Review on Induction and Mentoring Related to Early Career Teacher Attrition and Retention. Mentoring & Tutoring: Partnership in Learning, 7-26.
 
+## Paper Prototyping
+I created a paper prototype, [paper prototype 2](https://github.com/deco3500-2017/lornasfanbois/wiki/Week-8-Stand-Up-Paper-Prototyping), early in the project to allow exploration of different layout while also testing most of the same features as the other paper prototypes. The results of this session were analysed, and used to inform development of the early electronic prototype. 
+
+This prototype was tested with a couple of users, and their feedback is recorded under the photos of my [paper prototype](https://github.com/deco3500-2017/lornasfanbois/wiki/Week-8-Stand-Up-Paper-Prototyping). 
+
+Summary of User Feedback:
+* Interface not intuitive enough
+* Sort by function
+* Differentiate between topics or types of discussion whether it be lesson plan sharing, or questions and answers, or other.
+* Related or similar posts at the bottom of the page.
+
+Ideas that arose from the paper prototyping:
+* Being able to ask questions, open threads
+
+* Anonymizing people who ask questions, have them sending questions to admin and then admin posts the question to de identify the person asking
+
+* Could also assign Random handles to keep it anonymous
