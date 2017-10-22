@@ -38,3 +38,6 @@ Post tagging was prototyped as a way for users to be able to group their posts. 
 
 ### Viewing Posts
 Functions were written to print out posts for both testing purposes, and so functionality could be demonstrated to test users. 
+
+### Fixing Previously Working Functionality
+Had a number of issues with the introduction of bootstrap that broke previously working functionality. Had to diagnose and fix these issues. 
