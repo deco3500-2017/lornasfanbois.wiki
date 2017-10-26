@@ -7,4 +7,7 @@ I have also performed interviews with student teachers and tested our prototypes
 
 ![initial design concept](https://user-images.githubusercontent.com/30458672/31591769-12e2ff18-b266-11e7-8686-b2d4bf2778b4.png)
 
+## Poster
 
+Designed the poster
+![Final Poster](https://user-images.githubusercontent.com/30458672/32039720-08b8dd14-ba72-11e7-8fc5-b5c0b09c826a.png)
