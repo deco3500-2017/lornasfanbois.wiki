@@ -37,7 +37,21 @@ Posting was the first part of the system I created. This was the basis of our co
 Post tagging was prototyped as a way for users to be able to group their posts. Users are able to associate a number of tags with their posts, and will be able to search other user's posts using these tags.
 
 ### Viewing Posts
-Functions were written to print out posts for both testing purposes, and so functionality could be demonstrated to test users. 
+Functions were written to print out posts for both testing purposes, and so functionality could be demonstrated to test users. This system was further developed to facilitate the inclusion of commenting and liking of posts. 
 
 ### Fixing Previously Working Functionality
 Had a number of issues with the introduction of bootstrap that broke previously working functionality. Had to diagnose and fix these issues. 
+
+### Commenting 
+I wrote the commenting system to allow users to asynchronously comment on posts, and have relevant information within the HTML update to reflect the added comment, as well as have this information stored in the database. This involved creating relevant front-end elements and JavaScript, PhP, and database functionality. This system is part of the MVP and was prioritised accordingly. 
+
+### Liking
+I wrote the system for liking posts. This system was created to increase the level of social interaction of the application, and give users an idea of the ways that the quality of content would be controlled by users. This helps demonstrate the potential value of the system.
+
+### Approving Posts
+I created a very rough system to allow approval of posts. This system was intended to allow demonstration of the quality control system that will ensure content on the site is professional and appropriate. 
+
+### Styling
+I added some basic styling to the site to increase the readability of posts and comments, as well as provide visual indications that elements are interactable.   
+
+
