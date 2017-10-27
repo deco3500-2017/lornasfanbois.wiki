@@ -24,6 +24,21 @@ From these notes it can be seen that the platform being created should be one th
 Reference:
 Julie S. Long, S. M.-R. (2012). Literature Review on Induction and Mentoring Related to Early Career Teacher Attrition and Retention. Mentoring & Tutoring: Partnership in Learning, 7-26.
 
+## Sketches
+Before creating the paper prototype I made sketches to help translate all the functionality I wanted to have and where it would be laid out. Drawing from the research the design needed to allow for ease of access to content that the users would look for and be able to facilitate a community in which users could interact and learn from each other. 
+
+![home](https://user-images.githubusercontent.com/30488318/32083040-2793b22c-bb03-11e7-9e64-9cdda62e71c9.jpg)
+The home page I wanted to have the most viewed and highest rated pages on the front so if a new user is just exploring they would most likely want to view those items. However if the user was specifically looking for something then they could easily search on the search bar.
+
+![search](https://user-images.githubusercontent.com/30488318/32083043-27ea86d8-bb03-11e7-9eb3-7f267d6f5bcb.jpg)
+I wanted to make the search page have information about the pages a user would look for so the user could easily sift through all the entries. For example a user may want to only look at the latest posts, or only the most highly rated. So being able to sort through that was important in the design.
+
+![search](https://user-images.githubusercontent.com/30488318/32083043-27ea86d8-bb03-11e7-9eb3-7f267d6f5bcb.jpg)
+Once on the page the user should be able to look at the lesson plan and comment on different parts of it with pointers directly referring to what the comment is talking about.
+
+![user page](https://user-images.githubusercontent.com/30488318/32083044-28164e26-bb03-11e7-8843-7cb6007a88ba.jpg)
+The user page would have all the information about the user. This includes how long they have been on the site; how long they have been teaching; their contributions to the site such as commenting, posting and uploading.
+
 ## Paper Prototyping
 I created a paper prototype, [paper prototype 2](https://github.com/deco3500-2017/lornasfanbois/wiki/Week-8-Stand-Up-Paper-Prototyping), early in the project to allow exploration of different layout while also testing most of the same features as the other paper prototypes. The results of this session were analysed, and used to inform development of the early electronic prototype. 
 
