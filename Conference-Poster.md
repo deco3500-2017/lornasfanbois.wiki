@@ -19,3 +19,4 @@ We're going to make it in Illustrator
     * Solution - what we actually ended up
     * Course theory - what course theory have we utilised in order to produce this
 
+![Final Poster](https://user-images.githubusercontent.com/30458672/32039720-08b8dd14-ba72-11e7-8fc5-b5c0b09c826a.png)
