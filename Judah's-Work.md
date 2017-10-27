@@ -1,5 +1,5 @@
 ## Value Proposition Canvas
-![the value proposition canvas](https://user-images.githubusercontent.com/30488318/32083342-42da7172-bb05-11e7-89ef-8970de59081d.png)
+![the value proposition canvas](https://user-images.githubusercontent.com/30488318/32083475-1beaad92-bb06-11e7-985a-92642ae3dc7a.png)
 Early on within starting the project I created, with the help of the team, this value proposition canvas in order to brainstorm what we want our product to do for our target audience.
 
 ## Background Research
