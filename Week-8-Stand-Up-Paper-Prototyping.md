@@ -16,7 +16,7 @@ This prototype demonstrates three pages that would satisfy the project MVP:
 * A consideration is supply teachers - it is hard for them to pick up the tech because they're not doing it often
 * The comments and the main section of a lesson plan aren't clearly differentiated - you need to clearly indicate that the comments are comments, and not just more posts by other people
 * Add in another time section - where users can sort by period of the day. You're going to have to account for the requirements of lessons and when they're performed.
-* Navigation - good because you don't want to confuse peo
+* Navigation - good because you don't want to confuse people
 * The pin at the top looks like a pin and not a magnifying glass for searching
 * It is unclear how the plan and main page relate
 * This could also be a tool for teachers to organise their lesson plans
