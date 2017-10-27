@@ -60,3 +60,6 @@ Ideas that arose from the paper prototyping:
 * Anonymizing people who ask questions, have them sending questions to admin and then admin posts the question to de identify the person asking
 
 * Could also assign Random handles to keep it anonymous
+
+## Electronic Prototype
+Worked on fixes for the site. When the css was introduced to the site to style it, the site stopped printing posts from the database so I fixed that so it would output the posts from the database again. Also implemented the css onto the form page that creates new posts and allowed for comments to print under each post it was associated with however another was also working on that so we just used his code instead.  
