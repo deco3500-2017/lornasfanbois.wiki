@@ -1,3 +1,7 @@
+## Value Proposition Canvas
+![the value proposition canvas](https://user-images.githubusercontent.com/30488318/32083342-42da7172-bb05-11e7-89ef-8970de59081d.png)
+Early on within starting the project I created, with the help of the team, this value proposition canvas in order to brainstorm what we want our product to do for our target audience.
+
 ## Background Research
 From research gathered it can be seen that teacher attrition is an economic, social and educational concern (Julie S. Long, 2012). Induction programs which heavily involves mentoring can be seen to help alleviate this issue. These programs help alleviate early career teacher attrition, increase teacher retention rates and improve teaching quality(Julie S. Long, 2012).  
 
