@@ -64,3 +64,8 @@ Ideas that arose from the paper prototyping:
 ## Electronic Prototype
 ![electronic prototype](https://user-images.githubusercontent.com/30488318/32083688-d962234a-bb07-11e7-8a69-5979d8048a5c.PNG)
 Worked on fixes for the site. When the css was introduced to the site to style it, the site stopped printing posts from the database so I fixed that so it would output the posts from the database again. Also implemented the css onto the form page that creates new posts and allowed for comments to print under each post it was associated with however another was also working on that so we just used his code instead.  
+
+## Wiki
+[Research](https://github.com/deco3500-2017/lornasfanbois/wiki/Research)
+[Paper Prototype Results](https://github.com/deco3500-2017/lornasfanbois/wiki/Week-8-Stand-Up-Paper-Prototyping)
+[Paper Prototype Summary](https://github.com/deco3500-2017/lornasfanbois/wiki/Week-8-Stand-Up-Feedback-and-Summary)
